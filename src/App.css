@@ -1,0 +1,5 @@
+html,
+body {
+  background: radial-gradient(circle at top, #21371f, #020617);
+  min-height: 100%;
+}

@@ -1,0 +1,33 @@
+/* SearchInput.css */
+
+/* Contenedor opcional para centrar */
+.search-input-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+/* Estilo principal del input */
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Efecto al enfocar */
+.search-input:focus {
+  border-color: #9b59b6;
+  box-shadow: 0 4px 12px rgba(100, 33, 243, 0.2);
+}
+
+/* Placeholder estilizado */
+.search-input::placeholder {
+  color: #999;
+  font-style: italic;
+}

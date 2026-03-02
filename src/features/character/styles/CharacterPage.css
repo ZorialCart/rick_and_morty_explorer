@@ -1,0 +1,37 @@
+.container {
+    /* background-color: #1e211f;  */
+    /* background-color: radial-gradient(circle at top, #21371f, #020617); */
+    background-color: radial-gradient(circle at top, #020617, #21371f);
+
+    color: #ffffff;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.container input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 14px;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 24px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.container input[type="text"]:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+.titleImg {
+    display: block;
+    max-width: 40%;
+    margin: 0 auto;
+
+}
