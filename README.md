@@ -17,3 +17,14 @@ Clona el repositorio e instala dependencias:
 git clone https://github.com/tuusuario/rick-and-morty-explorer.git
 cd rick-and-morty-explorer
 npm install
+```
+
+## Variables de entorno
+
+El proyecto usa variables de entorno.
+
+Crear el archivo ```.env ``` el cual contendra lo siguiente:
+
+```bash
+VITE_BASE_URL=https://example.com
+```
